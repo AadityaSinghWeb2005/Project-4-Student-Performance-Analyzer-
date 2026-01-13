@@ -1,0 +1,93 @@
+
+Main goal of this project 
+Raw CSV --> Clean karna hai --> Visual analysis --> Buisness/academic insights
+
+🗂️ PROJECT KA COMPLETE FLOW
+
+(Main tumhe isi order me guide karunga 👇)
+
+🔹 STEP 1: Problem Statement (WHY)
+
+Project kis problem ko solve karta hai
+
+Hum kya analyze karna chahte hain
+
+Dataset se kya answers chahiye
+
+📌 Example questions:
+
+Students ka overall performance kaisa hai?
+
+Gender ka performance pe kya impact hai?
+
+Kaunse subjects correlated hain?
+
+🔹 STEP 2: Dataset Understanding
+
+head(), info(), describe()
+
+Columns ka meaning
+
+Data types
+
+Missing values check
+
+📌 Yahin se real thinking start hoti hai
+
+🔹 STEP 3: Data Cleaning (Pandas)
+
+Missing values
+
+Column naming
+
+Data consistency
+
+📌 Clean data = correct insights
+
+🔹 STEP 4: Univariate Analysis (Single column)
+
+Distribution of marks
+
+Gender count
+
+Subject-wise spread
+
+📊 Plots:
+
+histplot
+
+countplot
+
+🔹 STEP 5: Bivariate Analysis (Two columns)
+
+Gender vs marks
+
+Subject vs subject
+
+📊 Plots:
+
+boxplot
+
+violinplot
+
+scatterplot
+
+regplot
+
+🔹 STEP 6: Correlation Analysis
+
+Maths, Reading, Writing ka relation
+
+📊 Plot:
+
+heatmap
+
+🔹 STEP 7: Insights & Conclusion (MOST IMPORTANT 🔥)
+
+Graph ke neeche clear English/Hinglish insights
+
+Bullet points
+
+Business/Academic tone
+
+📌 Ye section hi project ko resume-worthy banata hai.
